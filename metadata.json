@@ -1,0 +1,5 @@
+{
+  "name": "Student Grade Manager (SGM)",
+  "description": "An offline-capable web app that calculates students’ grades, generates reports, and exports them to PDF or Excel. The app uses a green-shades theme and includes configurable administrative details.",
+  "requestFramePermissions": []
+}
